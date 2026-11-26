@@ -1,6 +1,6 @@
 # Gift Registry
 
-**Video Presentation:** (https://youtu.be/vF1fR6UDXWg)
+**Video Presentation:** (https://youtu.be/lt_LBeB5A08)
 
 ## About the Project
 

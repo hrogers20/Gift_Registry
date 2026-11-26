@@ -4,7 +4,7 @@ Author: Hannah Rogers
 Purpose: Allows users to create and manage a gift registry by adding,
 viewing, marking, and removing gifts.
 Resources: No starter code was used.
-Date: September 26, 2026
+Date: November 10, 2026
 """
 
 import json
